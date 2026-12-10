@@ -1,0 +1,38 @@
+{
+  "below_target_products": [
+    "STK-0001",
+    "STK-0002",
+    "STK-0003",
+    "STK-0004",
+    "STK-0005",
+    "STK-0006",
+    "STK-0007",
+    "STK-0008",
+    "STK-0009",
+    "STK-0010",
+    "STK-0011",
+    "STK-0012",
+    "STK-0013",
+    "STK-0014",
+    "STK-0015"
+  ],
+  "stale_price_products": [
+    "STK-0016",
+    "STK-0017",
+    "STK-0018",
+    "STK-0019",
+    "STK-0020",
+    "STK-0021",
+    "STK-0022",
+    "STK-0023",
+    "STK-0024",
+    "STK-0025"
+  ],
+  "excessive_discount_customers": [
+    "Marmara Teknik Hırdavat Ltd. Şti.",
+    "Müşteri Firma 15 Ltd. Şti.",
+    "Müşteri Firma 28 Ltd. Şti."
+  ],
+  "total_products": 300,
+  "total_customers": 40
+}

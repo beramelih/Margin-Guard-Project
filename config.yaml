@@ -1,0 +1,28 @@
+# Margin Guard Default Configuration
+version: "1.0.0"
+
+# Margin & Policy Thresholds
+thresholds:
+  default_target_margin_pct: 0.20       # Default target gross margin (20%)
+  max_allowed_discount_pct: 0.15        # Max discount permitted without approval (15%)
+  stale_price_cost_increase_pct: 0.10   # Cost increase threshold to flag stale sales price (10%)
+  stale_price_days_window: 45           # Days after cost rise during which price should adjust
+  thin_customer_margin_pct: 0.12        # Customer aggregate margin threshold (12%)
+
+# Landed Cost Adders (applied to base cost)
+landed_costs:
+  cargo_pct: 0.02          # Shipping & logistics adder (2%)
+  returns_pct: 0.01        # Expected returns & spoilage adder (1%)
+  payment_terms_pct: 0.02  # Financing & payment term cost adder (2%)
+
+# Product Matching Engine Settings
+matching:
+  high_confidence_threshold: 88.0
+  medium_confidence_threshold: 70.0
+
+# Memory Storage Paths
+memory:
+  directory: "memory"
+  mappings_file: "mappings_memory.json"
+  matches_file: "matches_memory.json"
+  dismissals_file: "dismissed_findings.json"
